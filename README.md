@@ -19,8 +19,8 @@ The original dataset was sourced from Netflix's open listings and cleaned using 
 
 ## 📁 Files
 - `netflix_cleaned.csv`: Cleaned dataset
-- `Netflix_Analysis.ipynb`: Jupyter Notebook with all code and charts
-- `images/`: Graphs from the project 
+- `Netflix_Data_Analysis.ipynb`: Jupyter Notebook with all code and charts
+- `netflix.docx`: Written report
 
-## 📬 Contact
-Feel free to reach out at: mohamedournani50@gmail.com
+## 👤 Author
+Mohamed Ournani · [GitHub](https://github.com/mohamed200025) · [LinkedIn](https://www.linkedin.com/in/mohamed-ournani-9871722a1)
